@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
-  "file": "Studio-HQ-Setup-1.0.3.exe",
-  "sha256": "ef8024e9172927980b7d32dc6d20bdf200440035b35e2cd887d08c9b27159a8d",
-  "size": 81459954,
-  "notes": "New Clients & money tab: what you're owed, overdue invoices, this month's income, every client's project stage, and a tech support timer you can start and stop from the tray.",
-  "date": "2026-12-18T13:56:57.691Z"
+  "version": "1.0.4",
+  "file": "Studio-HQ-Setup-1.0.4.exe",
+  "sha256": "599fc23c2103c4f71f507d4ff2282c04c1d5a9f1943f2aadce19942f5908dd44",
+  "size": 81473693,
+  "notes": "Payment alerts: a small, quiet card when a client pays (no sound unless you turn it on). Toggles in Settings.",
+  "date": "2026-12-18T15:02:18.049Z"
 }
