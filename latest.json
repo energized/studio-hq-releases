@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2",
-  "file": "Studio-HQ-Setup-1.0.2.exe",
-  "sha256": "6b65682d8b5ca4b1a40eeb2d31a0525e4d6f03a71436d4d9ce9dfc721631dde2",
-  "size": 81438571,
-  "notes": "Updates itself automatically. Version pill shows when you're on the latest. Visitor names and emails. Fixes the stacked chat card.",
-  "date": "2026-12-18T00:20:14.981Z"
+  "version": "1.0.3",
+  "file": "Studio-HQ-Setup-1.0.3.exe",
+  "sha256": "ef8024e9172927980b7d32dc6d20bdf200440035b35e2cd887d08c9b27159a8d",
+  "size": 81459954,
+  "notes": "New Clients & money tab: what you're owed, overdue invoices, this month's income, every client's project stage, and a tech support timer you can start and stop from the tray.",
+  "date": "2026-12-18T13:56:57.691Z"
 }
