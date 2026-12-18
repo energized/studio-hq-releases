@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
-  "file": "Studio-HQ-Setup-1.0.5.exe",
-  "sha256": "dca235adadc44d1bfca3ce30a6d1961d0aea242c0cb194c504cad8bfe37b0b79",
-  "size": 81437826,
-  "notes": "Quits cleanly every time (including when Windows shuts down), lighter background work, panel self-repairs.",
-  "date": "2026-12-18T15:35:20.668Z"
+  "version": "1.0.6",
+  "file": "Studio-HQ-Setup-1.0.6.exe",
+  "sha256": "14b4e4fd5cba21d3a4d4dfdbd3dfd05020d0a871a73f5a871876ffedfa14a301",
+  "size": 81555790,
+  "notes": "Payment alerts can play a cha-ching (Settings > Payment sound).",
+  "date": "2026-12-18T15:45:58.947Z"
 }
