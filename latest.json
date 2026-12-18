@@ -1,8 +1,8 @@
 {
-  "version": "1.0.4",
-  "file": "Studio-HQ-Setup-1.0.4.exe",
-  "sha256": "599fc23c2103c4f71f507d4ff2282c04c1d5a9f1943f2aadce19942f5908dd44",
-  "size": 81473693,
-  "notes": "Payment alerts: a small, quiet card when a client pays (no sound unless you turn it on). Toggles in Settings.",
-  "date": "2026-12-18T15:02:18.049Z"
+  "version": "1.0.5",
+  "file": "Studio-HQ-Setup-1.0.5.exe",
+  "sha256": "dca235adadc44d1bfca3ce30a6d1961d0aea242c0cb194c504cad8bfe37b0b79",
+  "size": 81437826,
+  "notes": "Quits cleanly every time (including when Windows shuts down), lighter background work, panel self-repairs.",
+  "date": "2026-12-18T15:35:20.668Z"
 }
