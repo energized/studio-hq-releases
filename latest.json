@@ -1,8 +1,8 @@
 {
-  "version": "1.0.7",
-  "file": "Studio-HQ-Setup-1.0.7.exe",
-  "sha256": "c59f2f2e91554f5de3247fa248d0ec29c991dbed5a77db604e35920cbf717151",
-  "size": 81563686,
-  "notes": "Pick your own payment sound (Settings > Payment sound file).",
-  "date": "2026-12-18T16:04:15.726Z"
+  "version": "1.0.8",
+  "file": "Studio-HQ-Setup-1.0.8.exe",
+  "sha256": "33795f5e88a2496401a8c8317dc3c870b199488cf43ecac793c584ba0a45ce03",
+  "size": 81433091,
+  "notes": "Payments use the chat chime by default; you can still choose your own sound.",
+  "date": "2026-12-18T16:27:10.652Z"
 }
